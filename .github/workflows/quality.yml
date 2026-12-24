@@ -24,7 +24,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up PHP.
-        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
+        uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
         with:
           coverage: none
           php-version: "8.2"
@@ -33,7 +33,7 @@ jobs:
         run: php tools/validate-skills.php
 
   quality:
-    uses: yii2-framework/actions/.github/workflows/quality.yml@f0e06ea5cc965cff4431177d448add7b7c98668b # v2.0.1
+    uses: yii2-framework/actions/.github/workflows/quality.yml@4bd25373aa13fc03cc8407d4c2d6c125e51c5e37 # v2.0.10
     permissions:
       contents: read
     with:
